@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Calculator-app/static/css/main.b0f96e72.css",
+    "main.js": "/Calculator-app/static/js/main.2da2a862.js",
+    "index.html": "/Calculator-app/index.html",
+    "main.b0f96e72.css.map": "/Calculator-app/static/css/main.b0f96e72.css.map",
+    "main.2da2a862.js.map": "/Calculator-app/static/js/main.2da2a862.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b0f96e72.css",
+    "static/js/main.2da2a862.js"
+  ]
+}
